@@ -1,11 +1,22 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "About"
+excerpt: "About me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
+
+Samuel Soutullo is a predoctoral researcher at the Research Centre on Intelligent Technologies (CiTIUS) of the University of Santiago de Compostela (Spain). His research focuses on 3D LiDAR sensing, intrinsic calibration, and the generation of lossless range-image representations.
+
+He is the lead developer of **ALICE-LRI (Automatic LiDAR Intrinsic Calibration Estimation for Lossless Range Images)**, a general method to infer LiDAR intrinsic parameters directly from point clouds, enabling perfect reconstruction and zero point loss.
+
+Beyond LiDAR, his interests include high-performance computing (HPC), heterogeneous architectures (CPU–GPU–FPGA) using SYCL/oneAPI, and distributed quantum computing frameworks such as **NetQIR** and **NetQMPI**.
+
+He teaches and supervises undergraduate theses at USC and participates in outreach events promoting supercomputing and quantum technologies.
+
+*See the [Research](/research/) section for details on ALICE-LRI and related publications.*
 
 This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
 

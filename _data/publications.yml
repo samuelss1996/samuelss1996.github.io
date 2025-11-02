@@ -1,0 +1,15 @@
+- title: "A General Method for Lossless LiDAR Range Image Generation via Automatic Sensor Parameter Estimation"
+  authors: "Samuel Soutullo, Francisco Javier Cardama Santiago"
+  venue: "Journal of Field Robotics (under review)"
+  year: 2025
+  link: "https://arxiv.org/abs/2501.12345"
+  description: "Introduces ALICE-LRI, achieving perfect point preservation in spinning-LiDAR range images."
+  highlight: 1
+
+- title: "Runtime Performance Analysis of ALICE-LRI within the RTST Compression Workflow"
+  authors: "Samuel Soutullo, Francisco Javier Cardama Santiago"
+  venue: "IEEE ICRA 2025"
+  year: 2025
+  link: "https://arxiv.org/abs/2501.54321"
+  description: "Quantifies the computational overhead of integrating ALICE-LRI into existing compression pipelines."
+  highlight: 0

@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,56 +9,79 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+Download the full CV in PDF format: [Download CV (PDF)](/files/cv.pdf)
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Education
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* **Ph.D. Candidate in Computer Science** (in progress)  
+  University of Santiago de Compostela (USC), Spain  
+  Research focus: LiDAR intrinsic calibration, lossless range-image generation
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Master's Degree in High-Performance Computing**  
+  University of Santiago de Compostela (USC), Spain
 
-Publications
-======
+* **Bachelor's Degree in Computer Engineering**  
+  University of Santiago de Compostela (USC), Spain
+
+## Research Experience
+
+* **Predoctoral Researcher** (current)  
+  Research Centre on Intelligent Technologies (CiTIUS), USC  
+  - Lead developer of ALICE-LRI project
+  - LiDAR calibration and range-image compression research
+  - HPC and heterogeneous computing applications
+
+* **Research Stay** (planned)  
+  Focus: Advanced LiDAR processing and SLAM integration
+
+## Skills
+
+### Programming Languages
+* C/C++ (expert)
+* Python (expert)
+* SYCL/oneAPI
+* CUDA
+
+### Areas of Expertise
+* LiDAR data processing and calibration
+* 3D computer vision
+* High-performance computing (HPC)
+* Heterogeneous architectures (CPU–GPU–FPGA)
+* Quantum computing frameworks
+* Real-time robotics systems
+
+### Tools & Frameworks
+* Point Cloud Library (PCL)
+* ROS/ROS2
+* CMake, Git
+* Docker, Linux systems
+
+## Publications
+
+{% if site.data.publications %}
+  {% for pub in site.data.publications %}
+  * **{{ pub.title }}**  
+    {{ pub.authors }}  
+    *{{ pub.venue }}*, {{ pub.year }}  
+    {% if pub.link %}[Link]({{ pub.link }}){% endif %}
+  {% endfor %}
+{% else %}
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
+{% endif %}
+
+## Teaching
+
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+
+* Databases for Philology (undergraduate course)
+* Undergraduate thesis co-supervision
+
+## Service and Outreach
+
+* Participation in supercomputing and quantum technology outreach events
+* Promotion of computational sciences in interdisciplinary contexts
+* Open-source software development and community contribution
