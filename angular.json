@@ -21,6 +21,7 @@
                         "aot": true,
                         "assets": [
                             "src/favicon.ico",
+                            { "glob": "apple-touch-icon*.png", "input": "src", "output": "/" },
                             "src/assets"
                         ],
                         "styles": [
@@ -91,6 +92,7 @@
                         "karmaConfig": "karma.conf.js",
                         "assets": [
                             "src/favicon.ico",
+                            { "glob": "apple-touch-icon*.png", "input": "src", "output": "/" },
                             "src/assets"
                         ],
                         "styles": [
